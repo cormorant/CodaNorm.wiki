@@ -11,13 +11,23 @@ The values of lapse time windows for P-, S-wave and coda (in seconds) and the co
 The program has a choice between obtaining of normalized values of the original amplitudes of the seismogram or values of amplitude spectrum, which is also defined in the configuration file (please, see Listing 1 for example).
 
 Example of configuration file:
+
 `[main]`
+
 `input_file = inputSTATION.dat`
+
 `station = STATION`
+
 `station_lat = 55.45`
+
 `station_lon = 37.36`
+
 `sd = 8`
-`coef = 2.5`
+
+`coef = 2.0`
+
 `plot = True`
+
 `freqs = 0.5 1 3 9 12`
+
 `algorithm = SQRT_SUM_SPECTRUM_AMP`
